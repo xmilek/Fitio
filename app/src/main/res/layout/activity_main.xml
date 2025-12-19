@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:textAlignment="center"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/appNameTitleView"
+        android:layout_width="190dp"
+        android:layout_height="68dp"
+        android:layout_marginStart="114dp"
+        android:layout_marginTop="56dp"
+        android:layout_marginEnd="115dp"
+        android:text="Fitio"
+        android:textAlignment="center"
+        android:textSize="60sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/bodyFatCalculatorBtn"
+        android:layout_width="264dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="74dp"
+        android:layout_marginTop="60dp"
+        android:layout_marginEnd="73dp"
+        android:backgroundTint="#009688"
+        android:text="Body Fat Calculator"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintTop_toBottomOf="@+id/dailyWaterIntakeBtn" />
+
+    <Button
+        android:id="@+id/dailyWaterIntakeBtn"
+        android:layout_width="264dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="60dp"
+        android:backgroundTint="#009688"
+        android:text="Daily Water Intake"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.503"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/stepsGoalCalculatorBtn" />
+
+    <Button
+        android:id="@+id/stepsGoalCalculatorBtn"
+        android:layout_width="264dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="74dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="74dp"
+        android:backgroundTint="#009688"
+        android:text="Steps Goal Calculator"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintTop_toBottomOf="@+id/quoteView" />
+
+    <TextView
+        android:id="@+id/quoteView"
+        android:layout_width="264dp"
+        android:layout_height="78dp"
+        android:layout_marginStart="71dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="72dp"
+        android:ellipsize="none"
+        android:gravity="center_horizontal"
+        android:scrollHorizontally="false"
+        android:singleLine="false"
+        android:text="Amateurs sit and wait for inspiration, the rest of us just get up and got to work."
+        android:textColorLink="#2F2F2F"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.75"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/appNameTitleView" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
